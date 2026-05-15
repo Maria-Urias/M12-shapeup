@@ -9,12 +9,40 @@
 			font-family: Arial, Helvetica, sans-serif;
 			line-height: 1.4;
 			margin: 0;
-			padding: 2rem;
+			padding: 0;
+		}
+
+		.banner {
+			background-color: #dbeeff;
+			padding: 1rem 2rem;
+			border-bottom: 2px solid #9ecfff;
+		}
+
+		.banner-content {
+			display: flex;
+			align-items: center;
+			gap: 1rem;
+			max-width: 800px;
+			margin: 0 auto;
+		}
+
+		.banner-content img {
+			width: 60px;
+			height: 60px;
+			object-fit: contain;
+		}
+
+		.banner-title {
+			color: blue;
+			font-weight: bold;
+			font-size: 2rem;
+			margin: 0;
 		}
 
 		main {
 			max-width: 800px;
 			margin: 0 auto;
+			padding: 2rem;
 		}
 
 		fieldset {
@@ -68,6 +96,13 @@
 </head>
 
 <body>
+	<header class="banner">
+		<div class="banner-content">
+			<img src="images/shape-up-logo.png" alt="Shape Up logo">
+			<h1 class="banner-title">Shape Up</h1>
+		</div>
+	</header>
+
 	<main>
 	    <h1>Meal plan order form</h1>
 		<p>Fill out the form as completely as possible and we will email you a weekly meal plan, customized for you--your lifestyle, your goals, and your personal needs.</p>
